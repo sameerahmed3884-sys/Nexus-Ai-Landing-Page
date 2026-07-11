@@ -1,2 +1,26 @@
-# Nexus-Ai-Landing-Page
-Modern, responsive landing page for an AI SaaS product — built with pure HTML, CSS &amp; JavaScript. Features smooth animations, dark theme, and sections for features, pricing, and testimonials.
+# Nexus AI - Landing Page
+
+Modern, responsive landing page for an AI SaaS product — built with pure HTML, CSS & JavaScript.
+
+<img width="1280" height="3119" alt="Untitled design (10)" src="https://github.com/user-attachments/assets/3cf90062-d316-49cf-a9b6-6aedab547ec6" />
+
+
+## ✨ Features
+- Clean, modern dark theme UI
+- Fully responsive design (mobile, tablet, desktop)
+- Smooth scroll animations
+- Sections: Hero, Features, How It Works, Pricing, Testimonials
+
+## 🛠️ Built With
+- HTML5
+- CSS3
+- JavaScript
+
+## 🚀 How to Run
+1. Download or clone this repository
+2. Open `index.html` file in your browser
+3. Done!
+
+## 👤 Author
+**Sameer Ahmed**
+- GitHub: [@sameerahmed3884-sys](https://github.com/sameerahmed3884-sys)
