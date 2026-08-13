@@ -2,6 +2,9 @@
 
 Modern, responsive landing page for an AI SaaS product — built with pure HTML, CSS & JavaScript.
 
+<img width="3034" height="1408" alt="f8063398-2a44-43f1-bbbb-2b0df16dddc6" src="https://github.com/user-attachments/assets/ce9711a2-4834-4a51-bb6a-19c5fcbc14be" />
+
+
 <img width="1280" height="3119" alt="Untitled design (10)" src="https://github.com/user-attachments/assets/3cf90062-d316-49cf-a9b6-6aedab547ec6" />
 
 
